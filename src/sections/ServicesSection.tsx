@@ -123,7 +123,7 @@ const ServicesSection = () => {
             Services
           </h2>
           <p className="text-lg text-[#A9B3C5] max-w-md">
-            Everything needed to run follow-up at scale—without adding headcount.
+            Everything needed to run follow-up at scale, without adding headcount.
           </p>
         </div>
 

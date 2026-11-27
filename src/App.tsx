@@ -5,7 +5,6 @@ import Navigation from './components/Navigation';
 import HeroSection from './sections/HeroSection';
 import WhatWeDoSection from './sections/WhatWeDoSection';
 import HowItWorksSection from './sections/HowItWorksSection';
-import ProofSection from './sections/ProofSection';
 import ServicesSection from './sections/ServicesSection';
 import WhoItsForSection from './sections/WhoItsForSection';
 import WhyNeptuneSection from './sections/WhyNeptuneSection';
@@ -68,7 +67,6 @@ function App() {
         <div className="relative z-10"><HeroSection /></div>
         <div className="relative z-20"><WhatWeDoSection /></div>
         <div className="relative z-30"><HowItWorksSection /></div>
-        <div className="relative z-40"><ProofSection /></div>
         <div className="relative z-50"><ServicesSection /></div>
         <div className="relative z-[60]"><WhoItsForSection /></div>
         <div className="relative z-[70]"><WhyNeptuneSection /></div>

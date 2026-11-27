@@ -115,7 +115,7 @@ const HowItWorksSection = () => {
       number: '01',
       icon: Plug,
       title: 'Connect',
-      description: 'We plug into your existing lead sources—no replatforming.',
+      description: 'We plug into your existing lead sources. No replatforming.',
     },
     {
       number: '02',

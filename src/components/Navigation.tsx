@@ -16,7 +16,6 @@ const Navigation = () => {
 
   const navLinks = [
     { label: 'Approach', href: '#approach' },
-    { label: 'Results', href: '#results' },
     { label: 'Services', href: '#services' },
     { label: 'Blog', href: '/blog', external: true },
     { label: 'Pricing', href: '#pricing' },

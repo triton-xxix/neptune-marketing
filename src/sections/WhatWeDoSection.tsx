@@ -133,7 +133,7 @@ const WhatWeDoSection = () => {
               What we do
             </h2>
             <p className="text-lg text-[#A9B3C5] leading-relaxed">
-              We turn dormant leads into booked calls—using polite, persistent
+              We turn dormant leads into booked calls, using polite, persistent
               AI follow-up via SMS and email.
             </p>
           </div>
@@ -163,10 +163,6 @@ const WhatWeDoSection = () => {
                 </div>
               ))}
             </div>
-
-            <p className="mt-6 text-sm text-[#A9B3C5] italic">
-              Typical clients see 15–30% reactivation in the first 60 days.
-            </p>
           </div>
         </div>
       </div>

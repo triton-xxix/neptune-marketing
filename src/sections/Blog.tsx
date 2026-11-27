@@ -14,14 +14,6 @@ interface BlogPost {
 
 const blogPosts: BlogPost[] = [
   {
-    id: 1,
-    title: 'The £200K Lead Reactivation Playbook',
-    excerpt: 'How we helped a client recover £200K+ from dormant leads using SMS + AI. Discover the exact strategy that turned cold leads into £200,000 in revenue.',
-    date: 'Feb 8, 2026',
-    readTime: '8 min read',
-    category: 'Case Study'
-  },
-  {
     id: 2,
     title: 'Why Most Lead Gen Agencies Fail',
     excerpt: 'The hidden goldmine in existing leads vs chasing new ones. Learn why your current leads are worth more than you think and why agencies ignore them.',

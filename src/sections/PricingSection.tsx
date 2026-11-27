@@ -119,7 +119,7 @@ const PricingSection = () => {
 
           {/* Note */}
           <p className="mt-6 text-sm text-[#A9B3C5] text-center">
-            We agree a fair rate upfront—so our incentives match yours.
+            We agree a fair rate upfront, so our incentives match yours.
           </p>
         </div>
 

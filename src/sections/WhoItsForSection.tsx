@@ -96,7 +96,7 @@ const WhoItsForSection = () => {
     {
       icon: Users,
       title: 'Teams with sales staff',
-      description: 'We book the appointment—your team closes the deal.',
+      description: 'We book the appointment, your team closes the deal.',
     },
     {
       icon: PoundSterling,

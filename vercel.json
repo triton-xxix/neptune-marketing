@@ -1,0 +1,7 @@
+{
+  "redirects": [
+    { "source": "/case-study-200k.html", "destination": "/", "permanent": true },
+    { "source": "/case-study-healthcare.html", "destination": "/", "permanent": true },
+    { "source": "/case-study-agencies.html", "destination": "/", "permanent": true }
+  ]
+}
